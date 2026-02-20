@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>JS Basics - JavaScript 연습</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>JavaScript 기초 연습</h1>
+
+  <!-- 1. const vs let -->
+  <section class="card">
+    <h2>1. const vs let</h2>
+    <div class="demo">
+      <button id="btn-const">const 재할당 시도</button>
+      <button id="btn-let">let 재할당 시도</button>
+      <pre id="output-var"></pre>
+    </div>
+  </section>
+
+  <!-- 2. 화살표 함수 -->
+  <section class="card">
+    <h2>2. 화살표 함수</h2>
+    <div class="demo">
+      <input type="number" id="num1" placeholder="숫자 1" value="10">
+      <input type="number" id="num2" placeholder="숫자 2" value="5">
+      <button id="btn-add">더하기</button>
+      <button id="btn-multiply">곱하기</button>
+      <pre id="output-arrow"></pre>
+    </div>
+  </section>
+
+  <!-- 3. 배열 메서드 -->
+  <section class="card">
+    <h2>3. 배열 메서드 (map, filter, reduce)</h2>
+    <div class="demo">
+      <p>원본 배열: <code id="original-array"></code></p>
+      <button id="btn-map">map: 2배로</button>
+      <button id="btn-filter">filter: 짝수만</button>
+      <button id="btn-reduce">reduce: 합계</button>
+      <pre id="output-array"></pre>
+    </div>
+  </section>
+
+  <!-- 4. 템플릿 리터럴 -->
+  <section class="card">
+    <h2>4. 템플릿 리터럴</h2>
+    <div class="demo">
+      <input type="text" id="user-name" placeholder="이름" value="홍길동">
+      <input type="number" id="user-age" placeholder="나이" value="25">
+      <button id="btn-template">인사말 생성</button>
+      <pre id="output-template"></pre>
+    </div>
+  </section>
+
+  <!-- 5. 구조 분해 할당 -->
+  <section class="card">
+    <h2>5. 구조 분해 할당</h2>
+    <div class="demo">
+      <button id="btn-destructure">실행</button>
+      <pre id="output-destructure"></pre>
+    </div>
+  </section>
+
+  <script src="app.js"></script>
+</body>
+</html>
